@@ -1,0 +1,334 @@
+/* ===========================
+   calendario.css
+=========================== */
+
+/* ---- Page Hero (reutiliza jugadores.css) ---- */
+.page-hero {
+  position: relative;
+  min-height: 40vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #1a1a1a 0%, #2d1500 60%, #1a1a1a 100%);
+  overflow: hidden;
+  padding-top: 70px;
+  text-align: center;
+}
+
+.page-hero-content {
+  position: relative;
+  z-index: 2;
+  padding: 60px 24px 40px;
+  animation: fadeInUp 0.8s ease both;
+}
+
+.page-title {
+  font-family: var(--fuente-titulo);
+  font-size: clamp(2.5rem, 7vw, 5.5rem);
+  color: var(--blanco);
+  line-height: 1;
+  margin-bottom: 12px;
+}
+
+.page-title span { color: var(--amarillo); }
+
+.page-subtitle {
+  font-family: var(--fuente-sub);
+  font-size: 1rem;
+  color: rgba(255,255,255,0.6);
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+/* ---- Resumen temporada ---- */
+.resumen-section {
+  background: linear-gradient(135deg, var(--rojo), var(--naranja));
+  padding: 36px 24px;
+}
+
+.resumen-container {
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.resumen-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: rgba(0,0,0,0.2);
+  border-radius: var(--radio);
+  padding: 20px 28px;
+  min-width: 110px;
+  border: 2px solid rgba(255,255,255,0.15);
+  transition: transform 0.3s;
+}
+
+.resumen-item:hover { transform: translateY(-4px); }
+
+.resumen-num {
+  font-family: var(--fuente-titulo);
+  font-size: 2.8rem;
+  color: var(--blanco);
+  line-height: 1;
+}
+
+.resumen-label {
+  font-family: var(--fuente-sub);
+  font-size: 0.72rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.8);
+  margin-top: 4px;
+  text-align: center;
+}
+
+/* ---- Filtros (igual que jugadores) ---- */
+.filtros-section {
+  background: var(--gris);
+  padding: 24px;
+  border-bottom: 2px solid rgba(255,255,255,0.05);
+}
+
+.filtros-container {
+  max-width: 800px;
+  margin: 0 auto;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.filtro-btn {
+  font-family: var(--fuente-sub);
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  padding: 10px 22px;
+  border-radius: 50px;
+  border: 2px solid rgba(255,255,255,0.2);
+  background: transparent;
+  color: rgba(255,255,255,0.6);
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.filtro-btn:hover { border-color: var(--naranja); color: var(--naranja); }
+
+.filtro-btn.active {
+  background: linear-gradient(135deg, var(--rojo), var(--naranja));
+  border-color: transparent;
+  color: var(--blanco);
+  box-shadow: 0 4px 15px rgba(214,40,40,0.4);
+}
+
+/* ---- Lista de partidos ---- */
+.partidos-section { background: var(--oscuro); }
+
+.partidos-lista {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.partido-row {
+  display: flex;
+  align-items: center;
+  background: var(--gris);
+  border-radius: var(--radio);
+  overflow: hidden;
+  border-left: 5px solid transparent;
+  transition: transform 0.3s, box-shadow 0.3s;
+  animation: fadeInUp 0.5s ease both;
+  gap: 0;
+}
+
+.partido-row:hover {
+  transform: translateX(6px);
+  box-shadow: 0 8px 30px rgba(0,0,0,0.3);
+}
+
+.partido-row.proximo  { border-left-color: var(--amarillo); }
+.partido-row.victoria { border-left-color: #22c55e; }
+.partido-row.empate   { border-left-color: #94a3b8; }
+.partido-row.derrota  { border-left-color: #ef4444; }
+
+.partido-row.oculto { display: none; }
+
+/* Columna fecha */
+.partido-fecha-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 80px;
+  padding: 20px 16px;
+  background: rgba(0,0,0,0.2);
+  border-right: 1px solid rgba(255,255,255,0.06);
+}
+
+.p-dia {
+  font-family: var(--fuente-titulo);
+  font-size: 2rem;
+  color: var(--amarillo);
+  line-height: 1;
+}
+
+.p-mes {
+  font-family: var(--fuente-sub);
+  font-size: 0.7rem;
+  color: rgba(255,255,255,0.5);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.p-hora {
+  font-family: var(--fuente-sub);
+  font-size: 0.75rem;
+  color: var(--naranja);
+  margin-top: 4px;
+  font-weight: 600;
+}
+
+/* Columna equipos */
+.partido-equipos {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 24px;
+  gap: 16px;
+}
+
+.p-equipo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+}
+
+.p-equipo.visitante {
+  flex-direction: row-reverse;
+  text-align: right;
+}
+
+.p-escudo { 
+  font-size: 2rem;
+  width: 50px;
+ }
+
+.p-nombre {
+  font-family: var(--fuente-sub);
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--blanco);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.p-vs {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  min-width: 80px;
+}
+
+.vs-text {
+  font-family: var(--fuente-titulo);
+  font-size: 1.6rem;
+  color: rgba(255,255,255,0.3);
+}
+
+.marcador {
+  font-family: var(--fuente-titulo);
+  font-size: 1.8rem;
+  color: var(--blanco);
+  letter-spacing: 2px;
+}
+
+/* Badges resultado */
+.vs-badge {
+  font-family: var(--fuente-sub);
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  padding: 2px 8px;
+  border-radius: 4px;
+  text-transform: uppercase;
+}
+
+.proximo-badge  { background: rgba(252,191,73,0.2);  color: var(--amarillo); }
+.victoria-badge { background: rgba(34,197,94,0.2);   color: #4ade80; }
+.empate-badge   { background: rgba(148,163,184,0.2); color: #cbd5e1; }
+.derrota-badge  { background: rgba(239,68,68,0.2);   color: #f87171; }
+
+/* Columna meta */
+.partido-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 20px 20px 20px 0;
+  min-width: 200px;
+  text-align: right;
+}
+
+.p-lugar,
+.p-torneo {
+  font-family: var(--fuente-sub);
+  font-size: 0.78rem;
+  color: rgba(255,255,255,0.5);
+  letter-spacing: 1px;
+}
+
+/* ---- Responsive ---- */
+@media (max-width: 768px) {
+  .partido-row {
+    flex-direction: column;
+    align-items: stretch;
+    border-left: none;
+    border-top: 5px solid transparent;
+  }
+
+  .partido-row.proximo  { border-top-color: var(--amarillo); }
+  .partido-row.victoria { border-top-color: #22c55e; }
+  .partido-row.empate   { border-top-color: #94a3b8; }
+  .partido-row.derrota  { border-top-color: #ef4444; }
+
+  .partido-fecha-col {
+    flex-direction: row;
+    gap: 12px;
+    border-right: none;
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+    padding: 12px 16px;
+  }
+
+  .partido-meta {
+    padding: 12px 16px;
+    text-align: left;
+  }
+
+  .p-equipo.visitante {
+    flex-direction: row;
+    width: 10px;
+    text-align: left;
+  }
+
+  .partido-equipos {
+    flex-wrap: wrap;
+    padding: 16px;
+  }
+
+  .resumen-container {
+    gap: 8px;
+  }
+
+  .resumen-item {
+    padding: 14px 18px;
+    min-width: 90px;
+  }
+}

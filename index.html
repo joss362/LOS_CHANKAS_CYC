@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Los Chankas CYC</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="stylesheet" href="css/responsive.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@400;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a  href="index.html" class="nav-logo">
+        <span class="logo-icon"><img src="img/Escudo_loschankas_cyc.png" alt=""></span>
+        <span class="logo-text">LOS <strong>CHANKAS</strong> CYC</span>
+      </a>
+
+      <!-- Menú hamburguesa (móvil) -->
+      <button class="hamburger" id="hamburger" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html" class="nav-link active">Inicio</a></li>
+        <li><a href="pages/jugadores.html" class="nav-link">Plantilla</a></li>
+        <li><a href="pages/calendario.html" class="nav-link">Partidos</a></li>
+        <li><a href="pages/noticias.html" class="nav-link">Noticias</a></li>
+        <li><a href="pages/galeria.html" class="nav-link">Galería</a></li>
+        <li><a href="pages/contacto.html" class="nav-link btn-contacto">Contacto</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="inicio">
+    <div class="hero-overlay">
+      <img src="img/cartel.png">
+    </div>
+    <div class="hero-content">
+      <p class="hero-tag">Club Deportivo</p>
+      <h1 class="hero-title">LOS <span>CHANKAS-CYC</span></h1>
+      <p class="hero-slogan">"Somos Guerreros"</p>
+      <div class="hero-buttons">
+        <a href="pages/jugadores.html" class="btn btn-primary">Ver Plantilla</a>
+        <a href="pages/calendario.html" class="btn btn-secondary">Próximos Partidos</a>
+      </div>
+    </div>
+    <div class="hero-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+    </div>
+  </section>
+
+  <!-- ===== STATS ===== -->
+  <section class="stats">
+    <div class="stats-container">
+      <div class="stat-item">
+        <span class="stat-number">24</span>
+        <span class="stat-label">Jugadores</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">12</span>
+        <span class="stat-label">Victorias</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">5K+</span>
+        <span class="stat-label">Hinchas</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRÓXIMO PARTIDO ===== -->
+  <section class="proximo-partido">
+    <div class="section-container">
+      <h2 class="section-title">Próximo <span>Partido</span></h2>
+      <div class="partido-card">
+        <div class="equipo equipo-local">
+          <div class="equipo-escudo"><img src="img/Escudo_loschankas_cyc.png" alt=""></div>
+          <p class="equipo-nombre">Los Chankas</p>
+        </div>
+        <div class="partido-info">
+          <span class="partido-vs">VS</span>
+          <p class="partido-fecha">📅 17 de Abril, 2026</p>
+          <p class="partido-hora">⏰ 15:00 hrs</p>
+          <p class="partido-lugar">📍 Estadio de Andahuaylas</p>
+        </div>
+        <div class="equipo equipo-rival">
+          <div class="equipo-escudo"><img src="img/equipos/atletico_grau.png" alt=""></div>
+          <p class="equipo-nombre">Atletico Grau</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== NOTICIAS RECIENTES ===== -->
+  <section class="noticias-preview">
+    <div class="section-container">
+      <h2 class="section-title">Últimas <span>Noticias</span></h2>
+      <div class="noticias-grid">
+        <article class="noticia-card">
+          <div class="noticia-img">🏅</div>
+          <div class="noticia-body">
+            <span class="noticia-fecha">20 Mar 2026</span>
+            <h3>Gran victoria en el torneo regional</h3>
+            <p>Los Chankas se impusieron con garra y corazón en el último encuentro disputado en casa.</p>
+            <a href="pages/noticias.html" class="leer-mas">Leer más →</a>
+          </div>
+        </article>
+        <article class="noticia-card">
+          <div class="noticia-img">🌟</div>
+          <div class="noticia-body">
+            <span class="noticia-fecha">15 Mar 2026</span>
+            <h3>Nuevo jugador se une a la plantilla</h3>
+            <p>El club anuncia la incorporación de un delantero centro de gran proyección para la temporada.</p>
+            <a href="pages/noticias.html" class="leer-mas">Leer más →</a>
+          </div>
+        </article>
+        <article class="noticia-card">
+          <div class="noticia-img">🔥</div>
+          <div class="noticia-body">
+            <span class="noticia-fecha">10 Mar 2026</span>
+            <h3>Entrenamiento intensivo de pretemporada</h3>
+            <p>El equipo se prepara con toda la intensidad guerrera para afrontar los retos de la temporada.</p>
+            <a href="pages/noticias.html" class="leer-mas">Leer más →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-logo">
+        <span><img src="img/Escudo_loschankas_cyc.png" alt=""> LOS CHANKAS FC</span>
+        <p>"Somos Guerreros"</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Inicio</a>
+        <a href="pages/jugadores.html">Plantilla</a>
+        <a href="pages/calendario.html">Partidos</a>
+        <a href="pages/contacto.html">Contacto</a>
+      </div>
+      <div class="footer-copy">
+        <p>© 2026 Los Chankas-CYC — Todos los derechos reservados</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

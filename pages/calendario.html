@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Partidos — Los Chankas FC</title>
+  <link rel="stylesheet" href="../css/style.css"/>
+  <link rel="stylesheet" href="../css/responsive.css"/>
+  <link rel="stylesheet" href="../css/calendario.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@400;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="../index.html"> <div class="nav-logo">
+        <span class="logo-icon"><img src="../img/Escudo_loschankas_cyc.png" alt=""></span>
+        <span class="logo-text">LOS <strong>CHANKAS</strong> CYC</span>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="../index.html" class="nav-link">Inicio</a></li>
+        <li><a href="jugadores.html" class="nav-link">Plantilla</a></li>
+        <li><a href="calendario.html" class="nav-link active">Partidos</a></li>
+        <li><a href="noticias.html" class="nav-link">Noticias</a></li>
+        <li><a href="galeria.html" class="nav-link">Galería</a></li>
+        <li><a href="contacto.html" class="nav-link btn-contacto">Contacto</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== PAGE HERO ===== -->
+  <section class="page-hero">
+    <div class="page-hero-content">
+      
+      <p class="hero-tag">Temporada 2026</p>
+      <h1 class="page-title">PARTIDOS Y <span>CALENDARIO</span></h1>
+      <p class="page-subtitle">Cada partido es una batalla, cada victoria es gloria</p>
+    </div>
+    <div class="hero-shapes">
+      <img src="../img/cartel.png">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+    </div>
+  </section>
+
+  <!-- ===== RESUMEN TEMPORADA ===== -->
+  <section class="resumen-section">
+    <div class="resumen-container">
+      <div class="resumen-item victoria">
+        <span class="resumen-num">12</span>
+        <span class="resumen-label">Victorias</span>
+      </div>
+      <div class="resumen-item empate">
+        <span class="resumen-num">4</span>
+        <span class="resumen-label">Empates</span>
+      </div>
+      <div class="resumen-item derrota">
+        <span class="resumen-num">2</span>
+        <span class="resumen-label">Derrotas</span>
+      </div>
+      <div class="resumen-item goles">
+        <span class="resumen-num">38</span>
+        <span class="resumen-label">Goles a Favor</span>
+      </div>
+      <div class="resumen-item goles-contra">
+        <span class="resumen-num">14</span>
+        <span class="resumen-label">Goles en Contra</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FILTROS ===== -->
+  <section class="filtros-section">
+    <div class="filtros-container">
+      <button class="filtro-btn active" data-filtro="todos">Todos</button>
+      <button class="filtro-btn" data-filtro="proximo">Próximos</button>
+      <button class="filtro-btn" data-filtro="victoria">Victorias</button>
+      <button class="filtro-btn" data-filtro="empate">Empates</button>
+      <button class="filtro-btn" data-filtro="derrota">Derrotas</button>
+    </div>
+  </section>
+
+  <!-- ===== PRÓXIMOS PARTIDOS ===== -->
+  <section class="partidos-section">
+    <div class="section-container">
+      <h2 class="section-title">Próximos <span>Partidos</span></h2>
+
+      <div class="partidos-lista" id="partidos-lista">
+
+        <!-- PRÓXIMOS -->
+        <div class="partido-row proximo" data-tipo="proximo">
+          <div class="partido-fecha-col">
+            <span class="p-dia">17</span>
+            <span class="p-mes">ABR</span>
+            <span class="p-hora">15:00</span>
+          </div>
+          <div class="partido-equipos">
+            <div class="p-equipo local">
+              <span class="p-escudo"><img src="../img/Escudo_loschankas_cyc.png" alt=""></span>
+              <span class="p-nombre">Los Chankas</span>
+            </div>
+            <div class="p-vs">
+              <span class="vs-badge proximo-badge">PRÓXIMO</span>
+              <span class="vs-text">VS</span>
+            </div>
+            <div class="p-equipo visitante">
+              <span class="p-escudo"><img src="../img/equipos/atletico_grau.png" alt=""></span>
+              <span class="p-nombre">Rival FC</span>
+            </div> 
+          </div>
+          <div class="partido-meta">
+            <span class="p-lugar">📍 Estadio Andahuaylazo</span>
+            <span class="p-torneo">🏅 Liga Regional</span>
+          </div>
+        </div>
+
+        <div class="partido-row proximo" data-tipo="proximo">
+          <div class="partido-fecha-col">
+            <span class="p-dia">22</span>
+            <span class="p-mes">ABR</span>
+            <span class="p-hora">16:00</span>
+          </div>
+          <div class="partido-equipos">
+            <div class="p-equipo local">
+              <span class="p-escudo">🏟️</span>
+              <span class="p-nombre">Deportivo Sur</span>
+            </div>
+            <div class="p-vs">
+              <span class="vs-badge proximo-badge">PRÓXIMO</span>
+              <span class="vs-text">VS</span>
+            </div>
+            <div class="p-equipo visitante">
+              <span class="p-escudo">⚽</span>
+              <span class="p-nombre">Los Chankas</span>
+            </div>
+          </div>
+          <div class="partido-meta">
+            <span class="p-lugar">📍 Estadio Sur</span>
+            <span class="p-torneo">🏅 Copa Regional</span>
+          </div>
+        </div>
+
+        <!-- VICTORIAS -->
+        <div class="partido-row victoria" data-tipo="victoria">
+          <div class="partido-fecha-col">
+            <span class="p-dia">20</span>
+            <span class="p-mes">MAR</span>
+            <span class="p-hora">FT</span>
+          </div>
+          <div class="partido-equipos">
+            <div class="p-equipo local">
+              <span class="p-escudo">⚽</span>
+              <span class="p-nombre">Los Chankas</span>
+            </div>
+            <div class="p-vs">
+              <span class="vs-badge victoria-badge">V</span>
+              <span class="marcador">3 — 1</span>
+            </div>
+            <div class="p-equipo visitante">
+              <span class="p-escudo">🦅</span>
+              <span class="p-nombre">Águilas FC</span>
+            </div>
+          </div>
+          <div class="partido-meta">
+            <span class="p-lugar">📍 Estadio Andahuaylazo</span>
+            <span class="p-torneo">🏅 Liga Regional</span>
+          </div>
+        </div>
+
+        <div class="partido-row victoria" data-tipo="victoria">
+          <div class="partido-fecha-col">
+            <span class="p-dia">10</span>
+            <span class="p-mes">MAR</span>
+            <span class="p-hora">FT</span>
+          </div>
+          <div class="partido-equipos">
+            <div class="p-equipo local">
+              <span class="p-escudo">🦁</span>
+              <span class="p-nombre">Leones SC</span>
+            </div>
+            <div class="p-vs">
+              <span class="vs-badge victoria-badge">V</span>
+              <span class="marcador">0 — 2</span>
+            </div>
+            <div class="p-equipo visitante">
+              <span class="p-escudo">⚽</span>
+              <span class="p-nombre">Los Chankas</span>
+            </div>
+          </div>
+          <div class="partido-meta">
+            <span class="p-lugar">📍 Estadio Norte</span>
+            <span class="p-torneo">🏅 Copa Regional</span>
+          </div>
+        </div>
+
+        <div class="partido-row victoria" data-tipo="victoria">
+          <div class="partido-fecha-col">
+            <span class="p-dia">28</span>
+            <span class="p-mes">FEB</span>
+            <span class="p-hora">FT</span>
+          </div>
+          <div class="partido-equipos">
+            <div class="p-equipo local">
+              <span class="p-escudo">⚽</span>
+              <span class="p-nombre">Los Chankas</span>
+            </div>
+            <div class="p-vs">
+              <span class="vs-badge victoria-badge">V</span>
+              <span class="marcador">4 — 0</span>
+            </div>
+            <div class="p-equipo visitante">
+              <span class="p-escudo">🌊</span>
+              <span class="p-nombre">Olas FC</span>
+            </div>
+          </div>
+          <div class="partido-meta">
+            <span class="p-lugar">📍 Estadio Andahuaylazo</span>
+            <span class="p-torneo">🏅 Liga Regional</span>
+          </div>
+        </div>
+
+        <!-- EMPATES -->
+        <div class="partido-row empate" data-tipo="empate">
+          <div class="partido-fecha-col">
+            <span class="p-dia">15</span>
+            <span class="p-mes">FEB</span>
+            <span class="p-hora">FT</span>
+          </div>
+          <div class="partido-equipos">
+            <div class="p-equipo local">
+              <span class="p-escudo">⚽</span>
+              <span class="p-nombre">Los Chankas</span>
+            </div>
+            <div class="p-vs">
+              <span class="vs-badge empate-badge">E</span>
+              <span class="marcador">1 — 1</span>
+            </div>
+            <div class="p-equipo visitante">
+              <span class="p-escudo">⭐</span>
+              <span class="p-nombre">Estrellas CF</span>
+            </div>
+          </div>
+          <div class="partido-meta">
+            <span class="p-lugar">📍 Estadio Andahuaylazo</span>
+            <span class="p-torneo">🏅 Liga Regional</span>
+          </div>
+        </div>
+
+        <!-- DERROTA -->
+        <div class="partido-row derrota" data-tipo="derrota">
+          <div class="partido-fecha-col">
+            <span class="p-dia">01</span>
+            <span class="p-mes">FEB</span>
+            <span class="p-hora">FT</span>
+          </div>
+          <div class="partido-equipos">
+            <div class="p-equipo local">
+              <span class="p-escudo">🔱</span>
+              <span class="p-nombre">Titanes FC</span>
+            </div>
+            <div class="p-vs">
+              <span class="vs-badge derrota-badge">D</span>
+              <span class="marcador">2 — 1</span>
+            </div>
+            <div class="p-equipo visitante">
+              <span class="p-escudo">⚽</span>
+              <span class="p-nombre">Los Chankas</span>
+            </div>
+          </div>
+          <div class="partido-meta">
+            <span class="p-lugar">📍 Estadio Titanes</span>
+            <span class="p-torneo">🏅 Copa Regional</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-logo">
+        <span>⚽ LOS CHANKAS FC</span>
+        <p>"Somos Guerreros"</p>
+      </div>
+      <div class="footer-links">
+        <a href="../index.html">Inicio</a>
+        <a href="jugadores.html">Plantilla</a>
+        <a href="calendario.html">Partidos</a>
+        <a href="contacto.html">Contacto</a>
+      </div>
+      <div class="footer-copy">
+        <p>© 2026 Los Chankas FC — Todos los derechos reservados</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/calendario.js"></script>
+</body>
+</html>

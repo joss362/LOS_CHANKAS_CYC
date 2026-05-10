@@ -1,0 +1,266 @@
+/* ===========================
+   noticias.css
+=========================== */
+
+/* ---- Page Hero ---- */
+.page-hero {
+  position: relative;
+  min-height: 40vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #1a1a1a 0%, #2d1500 60%, #1a1a1a 100%);
+  overflow: hidden;
+  padding-top: 70px;
+  text-align: center;
+}
+
+.page-hero-content {
+  position: relative;
+  z-index: 2;
+  padding: 60px 24px 40px;
+  animation: fadeInUp 0.8s ease both;
+}
+
+.page-title {
+  font-family: var(--fuente-titulo);
+  font-size: clamp(3rem, 8vw, 6rem);
+  color: var(--blanco);
+  line-height: 1;
+  margin-bottom: 12px;
+}
+
+.page-title span { color: var(--amarillo); }
+
+.page-subtitle {
+  font-family: var(--fuente-sub);
+  font-size: 1rem;
+  color: rgba(255,255,255,0.6);
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+/* ---- Noticia destacada ---- */
+.destacada-section {
+  background: var(--gris);
+}
+
+.noticia-destacada {
+  display: grid;
+  grid-template-columns: 1fr 1.6fr;
+  gap: 40px;
+  align-items: center;
+  background: rgba(255,255,255,0.03);
+  border: 2px solid var(--naranja);
+  border-radius: var(--radio);
+  overflow: hidden;
+  transition: box-shadow 0.3s;
+}
+
+.noticia-destacada:hover {
+  box-shadow: 0 16px 50px rgba(247,127,0,0.25);
+}
+
+.destacada-img {
+  height: 100%;
+  min-height: 320px;
+  background: linear-gradient(135deg, var(--rojo), var(--naranja));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 6rem;
+}
+
+.destacada-body {
+  padding: 36px 36px 36px 0;
+}
+
+.destacada-titulo {
+  font-family: var(--fuente-sub);
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--blanco);
+  line-height: 1.3;
+  margin: 12px 0 16px;
+}
+
+.destacada-texto {
+  font-size: 0.93rem;
+  color: rgba(255,255,255,0.65);
+  line-height: 1.7;
+  margin-bottom: 14px;
+}
+
+/* ---- Categorías (tags) ---- */
+.noticia-categoria {
+  font-family: var(--fuente-sub);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  padding: 3px 10px;
+  border-radius: 4px;
+  text-transform: uppercase;
+  margin-right: 8px;
+}
+
+.cat-club         { background: rgba(214,40,40,0.2);  color: #f87171; }
+.cat-partido      { background: rgba(247,127,0,0.2);  color: var(--amarillo); }
+.cat-jugador      { background: rgba(34,197,94,0.2);  color: #4ade80; }
+.cat-institucional{ background: rgba(99,102,241,0.2); color: #a5b4fc; }
+
+.noticia-fecha-tag {
+  font-family: var(--fuente-sub);
+  font-size: 0.78rem;
+  color: rgba(255,255,255,0.4);
+  letter-spacing: 1px;
+}
+
+/* ---- Filtros ---- */
+.filtros-section {
+  background: var(--oscuro);
+  padding: 24px;
+  border-bottom: 2px solid rgba(255,255,255,0.05);
+}
+
+.filtros-container {
+  max-width: 800px;
+  margin: 0 auto;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.filtro-btn {
+  font-family: var(--fuente-sub);
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  padding: 10px 22px;
+  border-radius: 50px;
+  border: 2px solid rgba(255,255,255,0.2);
+  background: transparent;
+  color: rgba(255,255,255,0.6);
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.filtro-btn:hover { border-color: var(--naranja); color: var(--naranja); }
+
+.filtro-btn.active {
+  background: linear-gradient(135deg, var(--rojo), var(--naranja));
+  border-color: transparent;
+  color: var(--blanco);
+  box-shadow: 0 4px 15px rgba(214,40,40,0.4);
+}
+
+/* ---- Grid noticias ---- */
+.noticias-section { background: var(--oscuro); }
+
+.noticias-grid-full {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 24px;
+}
+
+.noticia-card-full {
+  background: var(--gris);
+  border-radius: var(--radio);
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,0.07);
+  transition: transform 0.3s, box-shadow 0.3s;
+  animation: fadeInUp 0.5s ease both;
+  display: flex;
+  flex-direction: column;
+}
+
+.noticia-card-full:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 40px rgba(247,127,0,0.2);
+}
+
+.noticia-card-full.oculto { display: none; }
+
+/* Imagen de categoría */
+.card-img {
+  height: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 4rem;
+}
+
+.jugador-img      { background: linear-gradient(135deg, #1a5c2a, #16a34a); }
+.partido-img      { background: linear-gradient(135deg, #5c3a00, var(--naranja)); }
+.club-img         { background: linear-gradient(135deg, #5c1a1a, var(--rojo)); }
+.institucional-img{ background: linear-gradient(135deg, #1e1b4b, #4f46e5); }
+
+.card-body { padding: 20px; flex: 1; display: flex; flex-direction: column; }
+
+.card-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+}
+
+.card-fecha {
+  font-family: var(--fuente-sub);
+  font-size: 0.75rem;
+  color: rgba(255,255,255,0.4);
+  letter-spacing: 1px;
+}
+
+.card-body h3 {
+  font-family: var(--fuente-sub);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--blanco);
+  line-height: 1.4;
+  margin-bottom: 10px;
+}
+
+.card-body p {
+  font-size: 0.86rem;
+  color: rgba(255,255,255,0.55);
+  line-height: 1.65;
+  margin-bottom: 16px;
+  flex: 1;
+}
+
+.leer-mas {
+  font-family: var(--fuente-sub);
+  font-size: 0.85rem;
+  color: var(--amarillo);
+  letter-spacing: 1px;
+  transition: color 0.3s;
+  align-self: flex-start;
+}
+
+.leer-mas:hover { color: var(--naranja); }
+
+/* ---- Responsive ---- */
+@media (max-width: 768px) {
+  .noticia-destacada {
+    grid-template-columns: 1fr;
+  }
+
+  .destacada-img {
+    min-height: 180px;
+    font-size: 4rem;
+  }
+
+  .destacada-body {
+    padding: 24px;
+  }
+
+  .destacada-titulo { font-size: 1.3rem; }
+}
+
+@media (max-width: 480px) {
+  .noticias-grid-full {
+    grid-template-columns: 1fr;
+  }
+}

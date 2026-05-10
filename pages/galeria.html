@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Galería — Los Chankas FC</title>
+  <link rel="stylesheet" href="../css/style.css"/>
+  <link rel="stylesheet" href="../css/responsive.css"/>
+  <link rel="stylesheet" href="../css/galeria.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@400;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="../index.html"><div class="nav-logo">
+        <span class="logo-icon"><img src="../img/Escudo_loschankas_cyc.png" alt=""></span>
+        <span class="logo-text">LOS <strong>CHANKAS</strong> CYC</span>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="../index.html" class="nav-link">Inicio</a></li>
+        <li><a href="jugadores.html" class="nav-link">Plantilla</a></li>
+        <li><a href="calendario.html" class="nav-link">Partidos</a></li>
+        <li><a href="noticias.html" class="nav-link">Noticias</a></li>
+        <li><a href="galeria.html" class="nav-link active">Galería</a></li>
+        <li><a href="contacto.html" class="nav-link btn-contacto">Contacto</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== PAGE HERO ===== -->
+  <section class="page-hero">
+    <div class="page-hero-content">
+      <p class="hero-tag">Club Los Chankas FC</p>
+      <h1 class="page-title">GALERÍA <span>DE FOTOS</span></h1>
+      <p class="page-subtitle">Momentos que quedan en la historia Chanka</p>
+    </div>
+    <div class="hero-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+    </div>
+  </section>
+
+  <!-- ===== FILTROS ===== -->
+  <section class="filtros-section">
+    <div class="filtros-container">
+      <button class="filtro-btn active" data-filtro="todos">Todas</button>
+      <button class="filtro-btn" data-filtro="partido">Partidos</button>
+      <button class="filtro-btn" data-filtro="entrenamiento">Entrenamientos</button>
+      <button class="filtro-btn" data-filtro="celebracion">Celebraciones</button>
+      <button class="filtro-btn" data-filtro="hinchada">Hinchada</button>
+    </div>
+  </section>
+
+  <!-- ===== GALERÍA GRID ===== -->
+  <section class="galeria-section">
+    <div class="section-container">
+      <div class="galeria-grid" id="galeria-grid">
+
+        <!-- PARTIDOS -->
+        <div class="galeria-item grande" data-categoria="partido">
+          <div class="galeria-img" style="background: linear-gradient(135deg, #7f1d1d, #dc2626);">
+            <span class="galeria-emoji">⚽</span>
+          </div>
+          <div class="galeria-overlay">
+            <span class="galeria-categoria">Partido</span>
+            <p class="galeria-desc">Final del torneo regional vs Águilas FC</p>
+          </div>
+        </div>
+
+        <div class="galeria-item" data-categoria="partido">
+          <div class="galeria-img" style="background: linear-gradient(135deg, #92400e, #d97706);">
+            <span class="galeria-emoji">🥅</span>
+          </div>
+          <div class="galeria-overlay">
+            <span class="galeria-categoria">Partido</span>
+            <p class="galeria-desc">Gol de la victoria ante Leones SC</p>
+          </div>
+        </div>
+
+        <div class="galeria-item" data-categoria="celebracion">
+          <div class="galeria-img" style="background: linear-gradient(135deg, #78350f, #f59e0b);">
+            <span class="galeria-emoji">🏆</span>
+          </div>
+          <div class="galeria-overlay">
+            <span class="galeria-categoria">Celebración</span>
+            <p class="galeria-desc">Levantando el trofeo campeón 2026</p>
+          </div>
+        </div>
+
+        <div class="galeria-item" data-categoria="hinchada">
+          <div class="galeria-img" style="background: linear-gradient(135deg, #1e1b4b, #4338ca);">
+            <span class="galeria-emoji">🎉</span>
+          </div>
+          <div class="galeria-overlay">
+            <span class="galeria-categoria">Hinchada</span>
+            <p class="galeria-desc">La barra alentando con banderas</p>
+          </div>
+        </div>
+
+        <div class="galeria-item" data-categoria="entrenamiento">
+          <div class="galeria-img" style="background: linear-gradient(135deg, #14532d, #16a34a);">
+            <span class="galeria-emoji">🏋️</span>
+          </div>
+          <div class="galeria-overlay">
+            <span class="galeria-categoria">Entrenamiento</span>
+            <p class="galeria-desc">Sesión física de pretemporada</p>
+          </div>
+        </div>
+
+        <div class="galeria-item grande" data-categoria="hinchada">
+          <div class="galeria-img" style="background: linear-gradient(135deg, #7c2d12, #ea580c);">
+            <span class="galeria-emoji">🔥</span>
+          </div>
+          <div class="galeria-overlay">
+            <span class="galeria-categoria">Hinchada</span>
+            <p class="galeria-desc">Estadio lleno en la gran final</p>
+          </div>
+        </div>
+
+        <div class="galeria-item" data-categoria="partido">
+          <div class="galeria-img" style="background: linear-gradient(135deg, #831843, #db2777);">
+            <span class="galeria-emoji">⚡</span>
+          </div>
+          <div class="galeria-overlay">
+            <span class="galeria-categoria">Partido</span>
+            <p class="galeria-desc">Ataque en el partido vs Olas FC</p>
+          </div>
+        </div>
+
+        <div class="galeria-item" data-categoria="celebracion">
+          <div class="galeria-img" style="background: linear-gradient(135deg, #1e3a5f, #2563eb);">
+            <span class="galeria-emoji">🎊</span>
+          </div>
+          <div class="galeria-overlay">
+            <span class="galeria-categoria">Celebración</span>
+            <p class="galeria-desc">Los jugadores celebran con la hinchada</p>
+          </div>
+        </div>
+
+        <div class="galeria-item" data-categoria="entrenamiento">
+          <div class="galeria-img" style="background: linear-gradient(135deg, #064e3b, #059669);">
+            <span class="galeria-emoji">🎯</span>
+          </div>
+          <div class="galeria-overlay">
+            <span class="galeria-categoria">Entrenamiento</span>
+            <p class="galeria-desc">Práctica de tiro al arco</p>
+          </div>
+        </div>
+
+        <div class="galeria-item" data-categoria="partido">
+          <div class="galeria-img" style="background: linear-gradient(135deg, #3b1f00, #b45309);">
+            <span class="galeria-emoji">🛡️</span>
+          </div>
+          <div class="galeria-overlay">
+            <span class="galeria-categoria">Partido</span>
+            <p class="galeria-desc">Defensa sólida ante Titanes FC</p>
+          </div>
+        </div>
+
+        <div class="galeria-item grande" data-categoria="celebracion">
+          <div class="galeria-img" style="background: linear-gradient(135deg, #4a1942, #9333ea);">
+            <span class="galeria-emoji">🌟</span>
+          </div>
+          <div class="galeria-overlay">
+            <span class="galeria-categoria">Celebración</span>
+            <p class="galeria-desc">Ceremonia de premiación del torneo</p>
+          </div>
+        </div>
+
+        <div class="galeria-item" data-categoria="hinchada">
+          <div class="galeria-img" style="background: linear-gradient(135deg, #7f1d1d, #b91c1c);">
+            <span class="galeria-emoji">❤️‍🔥</span>
+          </div>
+          <div class="galeria-overlay">
+            <span class="galeria-categoria">Hinchada</span>
+            <p class="galeria-desc">Pasión y colores en las tribunas</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== LIGHTBOX ===== -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightbox-close">✕</button>
+    <button class="lightbox-prev" id="lightbox-prev">‹</button>
+    <button class="lightbox-next" id="lightbox-next">›</button>
+    <div class="lightbox-content">
+      <div class="lightbox-img" id="lightbox-img"></div>
+      <div class="lightbox-info">
+        <span class="lightbox-cat" id="lightbox-cat"></span>
+        <p class="lightbox-desc" id="lightbox-desc"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-logo">
+        <span>⚽ LOS CHANKAS FC</span>
+        <p>"Somos Guerreros"</p>
+      </div>
+      <div class="footer-links">
+        <a href="../index.html">Inicio</a>
+        <a href="jugadores.html">Plantilla</a>
+        <a href="calendario.html">Partidos</a>
+        <a href="contacto.html">Contacto</a>
+      </div>
+      <div class="footer-copy">
+        <p>© 2026 Los Chankas FC — Todos los derechos reservados</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/galeria.js"></script>
+</body>
+</html>

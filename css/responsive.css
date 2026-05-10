@@ -1,0 +1,113 @@
+/* ===========================
+   LOS CHANKAS FC — responsive.css
+=========================== */
+
+/* ---- Tablet (max 900px) ---- */
+@media (max-width: 900px) {
+
+  .stats-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .noticias-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .partido-card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-links {
+    justify-content: center;
+  }
+}
+
+/* ---- Móvil (max 640px) ---- */
+@media (max-width: 640px) {
+
+  /* Navbar móvil */
+  .hamburger {
+    display: flex;
+  }
+
+  .nav-menu {
+    position: fixed;
+    top: 70px;
+    left: 0; right: 0;
+    background: rgba(26,26,26,0.98);
+    flex-direction: column;
+    padding: 24px;
+    gap: 8px;
+    transform: translateY(-120%);
+    opacity: 0;
+    transition: transform 0.4s ease, opacity 0.3s;
+    border-bottom: 3px solid var(--naranja);
+  }
+
+  .nav-menu.open {
+    transform: translateY(0);
+    opacity: 1;
+  }
+
+  .nav-link {
+    font-size: 1.1rem;
+    padding: 12px 20px;
+    text-align: center;
+    width: 100%;
+  }
+
+  /* Hero móvil */
+  .hero-title {
+    font-size: 4.5rem;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .btn {
+    width: 100%;
+    max-width: 280px;
+    text-align: center;
+  }
+
+  /* Stats móvil */
+  .stats-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Noticias móvil */
+  .noticias-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Partido móvil */
+  .partido-card {
+    padding: 24px;
+  }
+
+  .equipo-escudo {
+    width: 70px;
+    height: 70px;
+    font-size: 2.5rem;
+  }
+}
+
+/* ---- Extra pequeño (max 400px) ---- */
+@media (max-width: 400px) {
+
+  .stats-container {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .stat-number {
+    font-size: 2.5rem;
+  }
+}
